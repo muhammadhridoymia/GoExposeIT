@@ -1,0 +1,90 @@
+
+
+
+/* General container */
+.processes {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  font-family: 'Poppins', sans-serif;
+  color: #1e293b; /* dark gray/blue for readability */
+}
+
+/* Tag / intro section */
+.tag {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.tag h2 {
+  font-size: 32px;
+  color: #0ea5e9; /* trustworthy blue */
+  margin-bottom: 15px;
+}
+
+.tag p {
+  font-size: 16px;
+  color: #334155; /* slightly lighter dark */
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Process boxes container */
+.processes-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+/* Each process card */
+.processes-cart {
+  background-color: #e6e7e9; /* light, calm background */
+  border-radius: 12px;
+  padding: 25px;
+  width: 350px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.processes-cart:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.processes-cart h3 {
+  font-size: 20px;
+  color: #0ea5e9;
+  margin-bottom: 15px;
+}
+
+.processes-cart p {
+  font-size: 15px;
+  color: #475569;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.processes-cart ul {
+  list-style: disc;
+  padding-left: 20px;
+  color: #64748b;
+}
+
+.processes-cart ul li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .processes-box {
+    flex-direction: column;
+    align-items: center;
+  }
+  .processes-cart {
+    width: 90%;
+  }
+}
+

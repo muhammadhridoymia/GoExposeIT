@@ -1,0 +1,147 @@
+.contact-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.contact-container h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.contact-subtitle {
+  text-align: center;
+  color: #070707;
+  margin-bottom: 30px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.contact-info {
+  background: #f7f9fc;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.contact-info h3 {
+  margin-bottom: 15px;
+  color: #0056d2;
+}
+
+.contact-info p {
+  margin: 8px 0;
+  color: #444;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.contact-form button {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #0056d2;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #003f9c;
+}
+
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+.spinner {
+  border: 3px solid #f3f3f3; /* Light grey */
+  border-top: 3px solid #ffffff; /* Blue */
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  animation: spin 1s linear infinite;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+
+.form-message {
+  margin-top: 10px;
+  font-weight: bold;
+  padding: 8px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.form-message.success {
+  color: #155724;
+  background-color: #52e675;
+  border: 1px solid #c3e6cb;
+}
+
+.form-message.error {
+  color: #721c24;
+  background-color: #e64552;
+  border: 1px solid #f5c6cb;
+}
+
+
+
+
+
+.background-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* Stretches video to fill screen */
+  z-index: -1;
+  opacity: 0.6;
+  pointer-events: none; /* Prevents video from blocking clicks */
+}
+
+/* For small devices */
+@media (max-width: 768px) {
+  .background-video {
+    object-position: center; /* Keep center of video visible */
+  }
+
+  .contact-container {
+    padding: 1rem;
+  }
+
+  .contact-grid {
+    display: flex;
+    flex-direction: column;
+  }
+}

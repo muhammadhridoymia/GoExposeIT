@@ -1,0 +1,150 @@
+.admin-container {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.admin-sidebar {
+  width: 220px;
+  background: #1e293b;
+  color: white;
+  padding: 20px;
+}
+.admin-sidebar h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+.admin-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+.admin-sidebar li {
+  margin: 12px 0;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+.admin-sidebar li:hover {
+  background: #334155;
+}
+
+/* Main */
+.admin-main {
+  flex: 1;
+  padding: 20px;
+  background: #f8fafc;
+}
+.admin-main h2 {
+  margin-bottom: 20px;
+}
+
+/* Table */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.admin-table th,
+.admin-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+.admin-table th {
+  background: #f1f5f9;
+  font-weight: bold;
+}
+
+/* Status Badges */
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.status-badge.completed {
+  background: #22c55e;
+  color: white;
+}
+.status-badge.pending {
+  background: #facc15;
+  color: black;
+}
+
+/* Buttons */
+.btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  margin: 0 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.complete-btn {
+  background: #3b82f6;
+  color: white;
+}
+.complete-btn:hover {
+  background: #2563eb;
+}
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+.delete-btn:hover {
+  background: #dc2626;
+}
+.retry-btn {
+  background: #f97316;
+  color: white;
+  margin-top: 12px;
+}
+.retry-btn:hover {
+  background: #ea580c;
+}
+
+/* Loading Spinner */
+.loading-container,
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  color: #1e293b;
+}
+
+.spinner {
+  border: 5px solid #e5e7eb;
+  border-top: 5px solid #3b82f6;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 1s linear infinite;
+  margin-bottom: 12px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.error-container p {
+  margin: 6px 0;
+  font-size: 16px;
+  color: #dc2626;
+}
+
+
+.disabled-btn {
+  background-color: gray !important;
+  color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
